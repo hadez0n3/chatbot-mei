@@ -67,3 +67,6 @@ chatbot_mei/
 - O MEI pode ter funcionário?
 - O MEI é obrigado a emitir nota fiscal?
 - Qual o prazo de entrega da Dirf 2025?
+
+- ## Recado Específico para Rita - Agradeço por todo o acompanhamento professora, tentei juntar o básico que aprendemos com o que pude pesquisar como ajuda e reforço, espero que tenha uma ótima jornada ainda pela vida! SZ
+  
