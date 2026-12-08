@@ -9,12 +9,12 @@ O projeto é uma adaptação de um chatbot desenvolvido em aula, que respondia d
 1. Os PDFs da pasta `documentos` são lidos e divididos em trechos menores (chunks).
 2. Cada trecho é transformado em um vetor numérico por um modelo de embeddings do Hugging Face, executado localmente.
 3. Os vetores são guardados em um banco vetorial (Chroma).
-4. Quando o usuário faz uma pergunta, o sistema busca os trechos mais parecidos com ela.
+4. Quando o usuário faz uma pergunta, o sistema busca os trechos mais parecidos com ela em cada documento separadamente (para que um documento grande, como o de IRPF, não ofusque os menores) e fica com os 8 melhores.
 5. Somente esses trechos são enviados ao modelo de linguagem (GPT-OSS-120B via Groq), que escreve a resposta e informa as fontes consultadas.
 
 ## Tecnologias
 
-Python, Streamlit, LangChain, Chroma, Hugging Face (`paraphrase-multilingual-MiniLM-L12-v2`) e Groq (`openai/gpt-oss-120b`).
+Python, Streamlit, LangChain, Chroma, Hugging Face (intfloat/multilingual-e5-small) e Groq (openai/gpt-oss-120b).
 
 ## Documentos utilizados
 
