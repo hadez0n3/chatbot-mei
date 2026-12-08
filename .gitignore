@@ -1,0 +1,14 @@
+# Chave da API (nunca enviar para o GitHub)
+.env
+
+# Ambiente virtual
+venv/
+.venv/
+
+# Banco vetorial gerado automaticamente pelo chatbot
+chroma_db/
+
+# Arquivos temporários do Python
+__pycache__/
+*.pyc
+.vscode/
